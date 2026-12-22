@@ -1,53 +1,42 @@
-# 👋 Hi, I'm Divyansh Dwivedi  
+# Divyansh Dwivedi
+**Data Operations | Analytics Engineering | Applied AI**
 
-🚀 **Data Science & AI Enthusiast** | 📊 **Analytics Student** | 🤖 **Machine Learning Engineer**  
+I build data pipelines, quality controls, reporting automations and machine learning prototypes. My professional experience spans retail and CPG data operations, BI reporting and AI model evaluation; my academic background is in mathematics and big data analytics.
 
----
+[LinkedIn](https://www.linkedin.com/in/divyansh-diwedi-ab987414b) · [GitHub](https://github.com/divyansh286)
 
-## 🌟 About Me  
-I’m passionate about turning data into intelligence and intelligence into action.  
-- 🎓 Currently pursuing **Data Science & Analytics**, with a strong focus on **Machine Learning & Deep Learning**.  
-- 💻 Experienced in **Python, R, SQL, and C++** with hands-on projects in forecasting, AI systems, and applied ML.  
-- 📈 Interests: **Big Data, Advanced Statistical Models, and Quantum Computing**.  
-- 🛠️ I also enjoy **UI/UX development** and building deployable end-to-end systems.  
+## Selected projects
 
----
+| Project | What it demonstrates | Evidence |
+|---|---|---|
+| [Retail Data Quality & Reporting Lab](retail-data-quality-lab/) | Python, SQL, batch ingestion, duplicate handling, exception auditing and reconciled reporting | 1,150 synthetic rows; 150 rejected; five local tests passed |
+| [Robotics Model Quality Lab](https://github.com/divyansh286/robotics-model-quality-lab) | Synthetic training data audit, behavioral cloning, model selection and evaluation | 95% held-out simulated reaching success (285/300); three local unit tests passed |
+| [Adam RAG Chatbot](https://github.com/divyansh286/Adam-rag-chatbot) | Document chunking, embeddings, FAISS retrieval, FastAPI and inspectable retrieval results | API examples, architecture, Docker setup and stub-based tests |
+| [ELORA AI](https://github.com/divyansh286/ELORA-AI-) | Multimodal generation, document retrieval and OCR | API contracts, architecture and Docker configuration |
+| [Retail Sales Forecasting](https://github.com/divyansh286/SARIMA-Forecasting-Retail-Sales) | Seasonal time series modeling, stationarity checks, diagnostic plots | Notebook, plots and report described in the project |
+| [Transformer Summarizer](https://github.com/divyansh286/Transformer-Summarizer-API-) | T5/BART inference, extractive sentence ranking, API validation | API examples, Docker configuration and mock-based tests |
 
-## 📂 Featured Projects  
+## Additional work
 
-Here are some of the projects I’ve worked on:  
+- [NLP sentiment and readability pipeline](https://github.com/divyansh286/NLP_sentiment_analysis) — URL extraction, explainable text metrics and structured Excel output.
+- [Query Transformer](https://github.com/divyansh286/query_app) — lightweight Python, SQLite and web UI prototype.
+- [FIFA World Cup 2022 prediction](https://github.com/divyansh286/FIFA_WORLDCUP_PREDICTION_2022) — earlier predictive modeling project.
 
-| Project | Description | Link |
-|---------|-------------|------|
-| **SARIMA Forecasting – Retail Sales** | Time series analysis & forecasting retail sales using SARIMA models. | [🔗 View Project](https://github.com/divyansh286/SARIMA-Forecasting-Retail-Sales) |
-| **FIFA World Cup Prediction 2022** | Predictive modeling for FIFA 2022 outcomes using ML techniques. | [🔗 View Project](https://github.com/divyansh286/FIFA_WORLDCUP_PREDICTION_2022) |
-| **Adam RAG Chatbot** | Retrieval-Augmented Generation (RAG) powered chatbot prototype in Python. | [🔗 View Project](https://github.com/divyansh286/Adam-rag-chatbot) |
-| **ELORA AI** | AI-based experimental project (early-stage). | [🔗 View Project](https://github.com/divyansh286/ELORA-AI-) |
+## Technical capabilities
 
----
+| Area | Tools and methods |
+|---|---|
+| Data engineering | Python, SQL, Snowflake, dbt, Azure, ETL/ELT, data validation and reconciliation |
+| Analytics & BI | Power BI, DAX, Excel/VBA, Power Query, Google Sheets, dashboarding, reporting automation |
+| Applied AI | scikit-learn, PyTorch, LangChain, FAISS, RAG, model evaluation, prompt workflows |
+| Software delivery | FastAPI, REST APIs, Git, GitHub, Docker, testing, CI/CD |
+| Statistics | Time series analysis, mathematical modeling and experimental evaluation |
 
-## 🔧 Tech Stack  
+## Professional focus
 
-- **Languages:** Python, R, SQL, C++  
-- **ML/DL Frameworks:** PyTorch, TensorFlow, Scikit-learn  
-- **Data Tools:** Pandas, NumPy, Matplotlib, Seaborn  
-- **Development Tools:** Git, Google Colab, Jupyter, Streamlit  
-- **Special Interests:** Quantum Computing, Advanced Mathematics  
+- Developing reliable data flows and quality checks for business reporting.
+- Automating recurring operational workflows using Python, SQL and low-code tools.
+- Building and evaluating AI systems with clearly defined metrics and limitations.
+- Connecting technical implementation to operational and business needs.
 
----
-
-## 📊 GitHub Stats  
-
-![Divyansh's GitHub stats](https://github-readme-stats.vercel.app/api?username=divyansh286&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=divyansh286&layout=compact&theme=radical)  
-
----
-
-## 🌐 Connect With Me  
-
-- 📧 Email: **divyanshdiwedi10@gmail.com**  
-- 💼 LinkedIn: [Divyansh Dwivedi](https://www.linkedin.com/in/divyansh-diwedi-ab987414b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)  
-
----
-
-⭐️ *“Data is the new oil, but only if refined with intelligence.”*
+The linked AI and analytics projects are independent portfolio experiments, not production systems or employer-owned implementations. Project metrics refer to the explicitly described local experiments; hosted CI, real-world generalization and deployment status are documented separately where applicable.
