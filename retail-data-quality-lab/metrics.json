@@ -1,0 +1,23 @@
+{
+  "expected_revenue_cents": 1062500,
+  "load": {
+    "accepted": 1000,
+    "rejected": 150,
+    "status": "processed"
+  },
+  "quarantine_by_reason": {
+    "duplicate": 100,
+    "invalid_units": 25,
+    "missing_key": 25
+  },
+  "raw_rows": 1150,
+  "reconciliation_passed": true,
+  "replay": {
+    "accepted": 0,
+    "rejected": 0,
+    "status": "already_processed"
+  },
+  "report_groups": 28,
+  "revenue_cents": 1062500,
+  "row_reconciliation_passed": true
+}
